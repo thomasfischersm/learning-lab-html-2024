@@ -318,6 +318,10 @@ document.addEventListener("DOMContentLoaded", function () {
     {
       "name": "3-Hour Acroyoga workshop on Sunday, 1/2/27: <a href='https://www.eventbrite.com/e/acroyoga-learning-lab-3-hour-special-tickets-2006253484178'>Sign up on Eventbrite (requires access code from completing the online orientation)</a>",
       "date": "2027-1-2"
+    },
+    {
+      "name": "Grand Central acroyoga photoshoot on Saturday, 1/9/27: <a href='https://www.eventbrite.com/e/acroyoga-photo-shoot-and-hang-at-grand-central-tickets-2006595279497'>Sign up on Eventbrite (return students only!)</a>",
+      "date": "2027-1-9"
     }/*,
     {
       "name": "<span style='color: red'>Retired from teaching with occasional workshops. Follow the newsletter to find out about them!</span>",
